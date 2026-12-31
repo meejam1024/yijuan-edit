@@ -18,7 +18,7 @@
 
 ## 放上網
 
-把所有檔案上傳到 repo 最外層，再用 GitHub Pages 或 Render 的 Static Site 發佈。`subject.js`、`sky.js`、`parts.js` 是認主體、天空、頭髮和衣服用的模型，要跟 `index.html` 放在一起。之後更新通常只要換 `index.html`。
+把所有檔案上傳到 repo 最外層，再用 GitHub Pages 或 Render 的 Static Site 發佈。`vision.js` 是辨識引擎，`subject.js`、`sky.js`、`parts.js` 是認主體、天空、頭髮和衣服用的模型，要跟 `index.html` 放在一起。之後更新通常只要換 `index.html`。
 
 ## 授權
 
@@ -28,8 +28,9 @@
 - 人像辨識：[Human](https://github.com/vladmandic/human)（MIT），模型來自 MediaPipe（Apache-2.0），執行時從 jsDelivr 載入。
 - 選取主體：[U²-Net](https://github.com/xuebinqin/U-2-Net) 小型版（Apache-2.0）。
 - 選取天空：[Sky-Segmentation-and-Post-processing](https://github.com/xiongzhu666/Sky-Segmentation-and-Post-processing)（MIT，Copyright (c) 2021 xiongzhu666）。
+- 辨識引擎：[TensorFlow.js](https://github.com/tensorflow/tfjs)（Apache-2.0），臉部特徵點為 MediaPipe Face Mesh（Apache-2.0）。
 - 分辨頭髮、衣服、皮膚：[MediaPipe Selfie Multiclass](https://ai.google.dev/edge/mediapipe/solutions/vision/image_segmenter)（Google，Apache-2.0，權重壓成 8 位元）。
 - Nikon 設定檔格式參考 [Nikon-Picture-Control-NCP-Analysis](https://github.com/Pinksert/Nikon-Picture-Control-NCP-Analysis) 和 [nikon-flexible-color-picture-control](https://github.com/ssssota/nikon-flexible-color-picture-control)（MIT）。
-- 範例照片：Kodak 公開測試照。
+- 範例照片：取自 [Start Bootstrap Business Casual](https://github.com/StartBootstrap/startbootstrap-business-casual)（MIT）。
 
 風格名稱只用來說明參考方向，與 Fujifilm、Nikon、Canon、Ricoh、OM SYSTEM 等品牌無關。
